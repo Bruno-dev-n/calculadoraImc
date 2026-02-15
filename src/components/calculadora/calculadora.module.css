@@ -1,0 +1,138 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100vw;
+    height: 100vh;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-image: url(../imagens/background/4kwallpaper.png);
+    background-size: cover;
+    background-attachment: fixed;
+    overflow: auto;
+    margin: 0 auto;
+}
+
+.containerHeader{
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 100px 20px 20px 20px  ;
+    position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+}
+.containerTitle{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #27632a;
+    text-align: center;
+    text-shadow: #faec30 3px 3px 2px, #f8fc2e 0px 0px 3px;
+    margin-bottom: 120px;
+}
+.containerP{
+    font-size: 1.2rem;
+    color: #0c6827;
+    text-shadow: #979242 3px 3px 2px, #fffffc 0px 0px 3px;
+    text-align: center;
+}
+.containerMain{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    position: fixed;
+    margin-top: 60px;
+}
+.mainloader{
+    color: darkgreen;
+    background-color: rgba(255, 255, 255, 0.671);
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+}
+.containerInput {
+    text-align: center;
+    padding: 10px;
+    font-size: 1rem;
+    border: 4px solid;
+    border-radius: 10px;
+    width: 200px;
+    color: #f8fc2e;
+    background-color: rgb(26, 77, 77);
+    border-color: #0c6827;
+}
+
+
+
+.containerfooter{
+    
+    position: fixed;
+    bottom: 0;
+    max-width: 980px;
+    padding-bottom: 30px;
+    text-align: center;
+    margin: auto;
+}
+.containerfooter p{
+    font-size: 0.7rem;
+    margin: 0;
+    text-shadow: #f8fc2e 2px 2px 1px, #0c6827 0px 0px 4px   ;
+    margin: 12px 0px 12px;
+}
+.containerfooter a{
+    text-decoration: none;
+    cursor: pointer;
+    }
+    @media (min-width: 375px) and (max-width: 915px) { 
+    .container {  
+        background-image: url(../imagens/background/19x6.png); 
+        background-size: cover; 
+        background-attachment: fixed;
+    } 
+    .containerHeader {
+        margin-top: 30px;
+        font-size: 1.5rem; 
+        padding: 0px 0px
+    }
+    .containerTitle { 
+        margin-bottom: 40px; 
+        padding: 0 0 0 0px;
+        margin: 0 0 20px 0;
+    } 
+    .containerInput { 
+        width: 100%;
+        font-size: 0.9rem; } 
+    } 
+    @media (min-width: 768px) and (max-width: 1000px) { 
+        .container{ 
+            background-image: url(../imagens/background/tablet.png); 
+            background-size: cover; 
+            background-attachment: fixed;
+        }
+        .containerTitle { 
+            font-weight: bold;
+            font-size: 2rem; 
+            margin-bottom: 60px; 
+        } 
+        .containerInput { 
+            width: 80%;
+            font-size: 1rem; } 
+        }
+    @media (aspect-ratio: 1/1) { 
+    .container { 
+        justify-content: flex-start; 
+        background-image: url(../imagens/background/1x1.png);
+        padding-top: 20px; 
+    } 
+    .containerTitle {
+        font-size: 2rem; 
+        margin-bottom: 20px; 
+    } 
+    .containerInput {
+        width: 70%;
+        font-size: 1rem;
+    }
+    }
